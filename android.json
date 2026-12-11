@@ -1,8 +1,8 @@
 {
-  "version": "1.39.0",
-  "build": 235,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.39.0-235/Lecteur-1.39.0-235.apk",
-  "sha256": "f3ddabc34bf285b649df25a025724f324cde592d6a2b73361c7286042bb67344",
-  "size": 41250613,
-  "notes": "Nouveau : karaoké (paroles en grand, voix atténuée), ambiances pour dormir (pluie, vagues, feu de cheminée) avec baisse progressive, histoire de l'album (Wikipédia), interface aux couleurs de la pochette, « Il y a un an », podcasts sans silences, secouer pour passer au suivant (Android)."
+  "version": "1.40.0",
+  "build": 245,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.40.0-245/Lecteur-1.40.0-245.apk",
+  "sha256": "6aac70df37b9dc889ae189805ce8b47c5c8e70f4a92e758fd3b907d288b56e70",
+  "size": 41450233,
+  "notes": "Nouveau : blind test (seul, à plusieurs, ou avec les téléphones des invités), mix par humeur, sonneries tirées d'un morceau (Android), copier la musique du Mac vers le téléphone, sauvegarde complète, nettoyage de la bibliothèque, égaliseur par appareil (casque, enceinte), un morceau à la fois par invité en soirée."
 }
