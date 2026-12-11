@@ -1,0 +1,8 @@
+{
+  "version": "1.37.0",
+  "build": 219,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.37.0-219/Lecteur-1.37.0-219.apk",
+  "sha256": "7bacbd421c71ca98105225999a02a965586d1108a7b9f9f495163387156ef191",
+  "size": 41173393,
+  "notes": "Première version Android avec mises à jour automatiques : interface téléphone (onglets, mini-lecteur, écran de lecture), musique du téléphone, lecture en arrière-plan, widget, envoi vers la TV, minuterie et égaliseur."
+}
