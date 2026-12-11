@@ -4,6 +4,15 @@
     <title>Lecteur</title>
     <language>fr</language>
     <item>
+      <title>Lecteur 1.40.0</title>
+      <pubDate>Fri, 11 Dec 2026 22:23:10 +0000</pubDate>
+      <sparkle:version>245</sparkle:version>
+      <sparkle:shortVersionString>1.40.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Nouveau : blind test (seul, à plusieurs, ou avec les téléphones des invités), mix par humeur, sonneries tirées d'un morceau (Android), copier la musique du Mac vers le téléphone, sauvegarde complète, nettoyage de la bibliothèque, égaliseur par appareil (casque, enceinte), un morceau à la fois par invité en soirée.</p>]]></description>
+      <enclosure url="https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/v1.40.0/Lecteur-1.40.0.dmg" type="application/octet-stream" sparkle:edSignature="a9wE37iWtPO7D9RYAQtvOICskSSScX/fBYy1/OunWbU+jPrqQhlTXjsxxVRUhoKx9tin09LvbN5HXQihsxMtDw==" length="75266519" />
+    </item>
+    <item>
       <title>Lecteur 1.39.0</title>
       <pubDate>Fri, 11 Dec 2026 21:01:12 +0000</pubDate>
       <sparkle:version>235</sparkle:version>
