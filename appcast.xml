@@ -4,6 +4,15 @@
     <title>Lecteur</title>
     <language>fr</language>
     <item>
+      <title>Lecteur 1.39.0</title>
+      <pubDate>Fri, 11 Dec 2026 21:01:12 +0000</pubDate>
+      <sparkle:version>235</sparkle:version>
+      <sparkle:shortVersionString>1.39.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Nouveau : karaoké (paroles en grand, voix atténuée), ambiances pour dormir (pluie, vagues, feu de cheminée) avec baisse progressive, histoire de l'album (Wikipédia), interface aux couleurs de la pochette, « Il y a un an », podcasts sans silences, secouer pour passer au suivant (Android).</p>]]></description>
+      <enclosure url="https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/v1.39.0/Lecteur-1.39.0.dmg" type="application/octet-stream" sparkle:edSignature="1roNvKl6dithjEE4mnLWOd36l7c3Dl/oRBr+UftbaQu14SB9Tqj1tnNAzvKtUSxtcOhsJlEFGoJ/6ecD84UHDg==" length="75213288" />
+    </item>
+    <item>
       <title>Lecteur 1.38.1</title>
       <pubDate>Fri, 11 Dec 2026 15:34:59 +0000</pubDate>
       <sparkle:version>226</sparkle:version>
