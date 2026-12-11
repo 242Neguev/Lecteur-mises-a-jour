@@ -3,5 +3,14 @@
   <channel>
     <title>Lecteur</title>
     <language>fr</language>
+    <item>
+      <title>Lecteur 1.37.0</title>
+      <pubDate>Fri, 11 Dec 2026 10:42:16 +0000</pubDate>
+      <sparkle:version>205</sparkle:version>
+      <sparkle:shortVersionString>1.37.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Première mise à jour automatique. Nouveautés : accueil et espace des labels, Studio de montage, synchronisation entre appareils par un dossier partagé, version anglaise, signalement de problème, accessibilité au clavier et lecteurs d'écran, taille du texte, et de nombreuses corrections de fluidité.</p>]]></description>
+      <enclosure url="https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/v1.37.0/Lecteur-1.37.0.dmg" type="application/octet-stream" sparkle:edSignature="jN0QtPG7baR0UAypRT1cyiy0KhPerMg67u9MHpYw3G2xD8nDviP/T2W93E7cBkSZzUUZ5d25VtNA3cW2A2DEDw==" length="75110362" />
+    </item>
   </channel>
 </rss>
