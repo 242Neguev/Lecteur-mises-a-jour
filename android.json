@@ -1,8 +1,8 @@
 {
-  "version": "1.37.0",
-  "build": 219,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.37.0-219/Lecteur-1.37.0-219.apk",
-  "sha256": "7bacbd421c71ca98105225999a02a965586d1108a7b9f9f495163387156ef191",
-  "size": 41173393,
-  "notes": "Première version Android avec mises à jour automatiques : interface téléphone (onglets, mini-lecteur, écran de lecture), musique du téléphone, lecture en arrière-plan, widget, envoi vers la TV, minuterie et égaliseur."
+  "version": "1.38.0",
+  "build": 221,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.38.0-221/Lecteur-1.38.0-221.apk",
+  "sha256": "37603a4bcc0802b3951609de190ec57fcffed10541a6af3490bb7f16021cfae7",
+  "size": 41174669,
+  "notes": "Version Android complète (interface téléphone, musique du téléphone, lecture en arrière-plan, widget, envoi vers la TV, mises à jour automatiques) ; synchro entre le Mac et le téléphone par le Wi-Fi (Réglages › Synchro) ; écran « À propos » (Eau sèche)."
 }
