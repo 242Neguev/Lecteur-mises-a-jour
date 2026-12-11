@@ -4,6 +4,15 @@
     <title>Lecteur</title>
     <language>fr</language>
     <item>
+      <title>Lecteur 1.38.1</title>
+      <pubDate>Fri, 11 Dec 2026 15:34:59 +0000</pubDate>
+      <sparkle:version>226</sparkle:version>
+      <sparkle:shortVersionString>1.38.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Synchro Wi-Fi : le Mac affiche son adresse, et le téléphone peut la saisir si le Mac n'est pas trouvé tout seul. Widget Android plus riche (deux tailles, couleurs de la pochette).</p>]]></description>
+      <enclosure url="https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/v1.38.1/Lecteur-1.38.1.dmg" type="application/octet-stream" sparkle:edSignature="tHVbP0pcq0btFEl/BIxHIwANhkwoTtcpdq/00VJBWhW9TtlAaCCRq5hRM5mA0tD5nHKrCrPrJxy61VO0yqF+DQ==" length="75095631" />
+    </item>
+    <item>
       <title>Lecteur 1.38.0</title>
       <pubDate>Fri, 11 Dec 2026 15:08:05 +0000</pubDate>
       <sparkle:version>221</sparkle:version>
