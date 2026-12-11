@@ -1,8 +1,8 @@
 {
-  "version": "1.38.1",
-  "build": 226,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.38.1-226/Lecteur-1.38.1-226.apk",
-  "sha256": "5a0440994bbd9eb75315e9fb8815b82cef9185a413e1b3a8a5276e61becc1e7e",
-  "size": 41183061,
-  "notes": "Synchro Wi-Fi : le Mac affiche son adresse, et le téléphone peut la saisir si le Mac n'est pas trouvé tout seul. Widget Android plus riche (deux tailles, couleurs de la pochette)."
+  "version": "1.38.2",
+  "build": 228,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.38.2-228/Lecteur-1.38.2-228.apk",
+  "sha256": "55d7452f14a9f2651013f01793d51b7d8b1992c557e8dbc354b571bfe659b57e",
+  "size": 41183385,
+  "notes": "Toute la musique du téléphone (comme VLC, sans les enregistrements d'appels), « Ouvrir avec » depuis l'explorateur de fichiers, lecture dans le Dynamic Port."
 }
