@@ -1,8 +1,8 @@
 {
-  "version": "1.38.0",
-  "build": 221,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.38.0-221/Lecteur-1.38.0-221.apk",
-  "sha256": "37603a4bcc0802b3951609de190ec57fcffed10541a6af3490bb7f16021cfae7",
-  "size": 41174669,
-  "notes": "Version Android complète (interface téléphone, musique du téléphone, lecture en arrière-plan, widget, envoi vers la TV, mises à jour automatiques) ; synchro entre le Mac et le téléphone par le Wi-Fi (Réglages › Synchro) ; écran « À propos » (Eau sèche)."
+  "version": "1.38.1",
+  "build": 226,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.38.1-226/Lecteur-1.38.1-226.apk",
+  "sha256": "5a0440994bbd9eb75315e9fb8815b82cef9185a413e1b3a8a5276e61becc1e7e",
+  "size": 41183061,
+  "notes": "Synchro Wi-Fi : le Mac affiche son adresse, et le téléphone peut la saisir si le Mac n'est pas trouvé tout seul. Widget Android plus riche (deux tailles, couleurs de la pochette)."
 }
