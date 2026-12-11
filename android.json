@@ -1,8 +1,8 @@
 {
-  "version": "1.38.2",
-  "build": 228,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.38.2-228/Lecteur-1.38.2-228.apk",
-  "sha256": "55d7452f14a9f2651013f01793d51b7d8b1992c557e8dbc354b571bfe659b57e",
-  "size": 41183385,
-  "notes": "Toute la musique du téléphone (comme VLC, sans les enregistrements d'appels), « Ouvrir avec » depuis l'explorateur de fichiers, lecture dans le Dynamic Port."
+  "version": "1.39.0",
+  "build": 235,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.39.0-235/Lecteur-1.39.0-235.apk",
+  "sha256": "f3ddabc34bf285b649df25a025724f324cde592d6a2b73361c7286042bb67344",
+  "size": 41250613,
+  "notes": "Nouveau : karaoké (paroles en grand, voix atténuée), ambiances pour dormir (pluie, vagues, feu de cheminée) avec baisse progressive, histoire de l'album (Wikipédia), interface aux couleurs de la pochette, « Il y a un an », podcasts sans silences, secouer pour passer au suivant (Android)."
 }
