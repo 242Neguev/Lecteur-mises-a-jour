@@ -4,6 +4,15 @@
     <title>Lecteur</title>
     <language>fr</language>
     <item>
+      <title>Flow 1.42.0</title>
+      <pubDate>Sat, 12 Dec 2026 08:25:15 +0000</pubDate>
+      <sparkle:version>249</sparkle:version>
+      <sparkle:shortVersionString>1.42.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Flow prend vie : démarrage animé (le câble se branche), câble qui ondule avec la musique, progression en câble, barres onde-lecture, bouton lecture qui se transforme, écrans vides illustrés.</p>]]></description>
+      <enclosure url="https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/v1.42.0/Flow-1.42.0.dmg" type="application/octet-stream" sparkle:edSignature="lJtbTABLOpeJ8Jl4DILg6adVqsRDRF6oq1toID/Cm7HhGGyVp/s4wmllzGsqG0Sqo+jSxte2YwJxLTqNgVN5Aw==" length="74599322" />
+    </item>
+    <item>
       <title>Flow 1.41.0</title>
       <pubDate>Sat, 12 Dec 2026 07:39:36 +0000</pubDate>
       <sparkle:version>247</sparkle:version>
