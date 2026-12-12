@@ -1,8 +1,8 @@
 {
-  "version": "1.50.0",
-  "build": 268,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.50.0-268/Flow-1.50.0-268.apk",
-  "sha256": "5d9502e3cd514e3b24aedef2155ef847ed6ad0a8713673d705120eaeb4415324",
-  "size": 42676948,
-  "notes": "Karaoké réparé : la voix est vraiment retirée. Podcasts : les silences sont vraiment sautés. L'égaliseur remarche avec eux."
+  "version": "1.51.0",
+  "build": 270,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.51.0-270/Flow-1.51.0-270.apk",
+  "sha256": "310eb83cf198293eb0575ba0924035c9d30433c6b66003d72070771c7fbeda99",
+  "size": 42676944,
+  "notes": "Karaoké : la voix est retirée 3 fois plus vite sur téléphone."
 }
