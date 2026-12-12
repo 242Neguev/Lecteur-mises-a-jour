@@ -1,8 +1,8 @@
 {
-  "version": "1.45.0",
-  "build": 258,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.45.0-258/Flow-1.45.0-258.apk",
-  "sha256": "79884d66720128e5f7b7350c7281f445cf149b7f7b1bd30b3af357c1fd839111",
-  "size": 41604513,
-  "notes": "Volume égal : plus de morceau qui fait sursauter, même la musique de WhatsApp. Titres et artistes nettoyés (« Official Video », sites…). Nettoyage › Compléter en ligne : albums et pochettes retrouvés."
+  "version": "1.46.0",
+  "build": 260,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.46.0-260/Flow-1.46.0-260.apk",
+  "sha256": "c57a2c9865ba1dcdd67cd61452e30849f3e0875479aaa309fce2a5f73e6cee2e",
+  "size": 42610372,
+  "notes": "Envoyer à un ami, sans internet : un morceau, un album, une liste ou une vidéo › Envoyer à un ami ; ton ami scanne le QR code dans Toi › Recevoir d'un ami."
 }
