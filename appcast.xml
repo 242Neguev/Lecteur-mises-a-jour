@@ -4,6 +4,15 @@
     <title>Lecteur</title>
     <language>fr</language>
     <item>
+      <title>Flow 1.47.0</title>
+      <pubDate>Sat, 12 Dec 2026 19:28:56 +0000</pubDate>
+      <sparkle:version>262</sparkle:version>
+      <sparkle:shortVersionString>1.47.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Reçus sur WhatsApp : tes sons et clips rangés et datés, à nommer en un toucher. « Garder le son » d'une vidéo : la musique d'un clip dans ta musique, sans perte.</p>]]></description>
+      <enclosure url="https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/v1.47.0/Flow-1.47.0.dmg" type="application/octet-stream" sparkle:edSignature="XMdwCKQ6tHmlGOMuOjrS8BQuZx3GXd6HUrX0YdbKZvGtWKwY2CVYKD7ora0PRyK9Rx5fpH6GaoQsCo3loT7oCQ==" length="74574870" />
+    </item>
+    <item>
       <title>Flow 1.46.0</title>
       <pubDate>Sat, 12 Dec 2026 11:25:08 +0000</pubDate>
       <sparkle:version>260</sparkle:version>
