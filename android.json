@@ -1,8 +1,8 @@
 {
-  "version": "1.47.0",
-  "build": 262,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.47.0-262/Flow-1.47.0-262.apk",
-  "sha256": "2d67751ad8b8e4b586010ce0ea27db95561208093da02de41fd08346af678da4",
-  "size": 42610804,
-  "notes": "Reçus sur WhatsApp : tes sons et clips rangés et datés, à nommer en un toucher. « Garder le son » d'une vidéo : la musique d'un clip dans ta musique, sans perte."
+  "version": "1.48.0",
+  "build": 264,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.48.0-264/Flow-1.48.0-264.apk",
+  "sha256": "a5a2a1f82474a5c4e45047aa4e2446565d0fe658cdaa8ddf50954a1bf5726bf6",
+  "size": 42611352,
+  "notes": "Mode économie (batterie et données mobiles). Nettoyage › Ce qui prend le plus de place. Sauvegarde chaque semaine, et une restauration qui retrouve tes morceaux sur un nouveau téléphone."
 }
