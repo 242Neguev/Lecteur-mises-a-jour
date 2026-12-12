@@ -1,8 +1,8 @@
 {
-  "version": "1.40.0",
-  "build": 245,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.40.0-245/Lecteur-1.40.0-245.apk",
-  "sha256": "6aac70df37b9dc889ae189805ce8b47c5c8e70f4a92e758fd3b907d288b56e70",
-  "size": 41450233,
-  "notes": "Nouveau : blind test (seul, à plusieurs, ou avec les téléphones des invités), mix par humeur, sonneries tirées d'un morceau (Android), copier la musique du Mac vers le téléphone, sauvegarde complète, nettoyage de la bibliothèque, égaliseur par appareil (casque, enceinte), un morceau à la fois par invité en soirée."
+  "version": "1.41.0",
+  "build": 247,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.41.0-247/Flow-1.41.0-247.apk",
+  "sha256": "c720516520e8d4d3443c842a9776096f5bf86dec09dda370748283f4dce2b922",
+  "size": 41471961,
+  "notes": "Le Lecteur devient Flow : nouveau nom, nouveau logo et nouvelle icône, sur toutes les versions. Tes données et tes réglages sont gardés."
 }
