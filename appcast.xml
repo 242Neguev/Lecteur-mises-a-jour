@@ -4,6 +4,15 @@
     <title>Lecteur</title>
     <language>fr</language>
     <item>
+      <title>Flow 1.52.0</title>
+      <pubDate>Sat, 12 Dec 2026 21:40:36 +0000</pubDate>
+      <sparkle:version>272</sparkle:version>
+      <sparkle:shortVersionString>1.52.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Correction urgente : après le karaoké, les morceaux suivants n'avaient plus de son.</p>]]></description>
+      <enclosure url="https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/v1.52.0/Flow-1.52.0.dmg" type="application/octet-stream" sparkle:edSignature="23iiTGuUXSxc7aUZTwNT8b9wvU0bKTfn6WYG2U5kNQuDQ/I+gKSyQeP+iKDxkWLVcMN2mIu2SN98c+FUwZwsAA==" length="74582784" />
+    </item>
+    <item>
       <title>Flow 1.51.0</title>
       <pubDate>Sat, 12 Dec 2026 21:00:07 +0000</pubDate>
       <sparkle:version>270</sparkle:version>
