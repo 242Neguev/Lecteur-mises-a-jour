@@ -4,6 +4,15 @@
     <title>Lecteur</title>
     <language>fr</language>
     <item>
+      <title>Flow 1.41.0</title>
+      <pubDate>Sat, 12 Dec 2026 07:39:36 +0000</pubDate>
+      <sparkle:version>247</sparkle:version>
+      <sparkle:shortVersionString>1.41.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Le Lecteur devient Flow : nouveau nom, nouveau logo et nouvelle icône, sur toutes les versions. Tes données et tes réglages sont gardés.</p>]]></description>
+      <enclosure url="https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/v1.41.0/Flow-1.41.0.dmg" type="application/octet-stream" sparkle:edSignature="wGppEL8QceIEExATxmfMtxCXAXBjE32nZUB/1sl6wGuh731sdDk//R0o1JzLoEbDdYX25PWWHJuZchDPp8YfBg==" length="74206449" />
+    </item>
+    <item>
       <title>Lecteur 1.40.0</title>
       <pubDate>Fri, 11 Dec 2026 22:23:10 +0000</pubDate>
       <sparkle:version>245</sparkle:version>
