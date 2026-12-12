@@ -1,8 +1,8 @@
 {
-  "version": "1.49.0",
-  "build": 266,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.49.0-266/Flow-1.49.0-266.apk",
-  "sha256": "5a14bb9bb7a70735b0b8bb359e2e343ae0396412571e01bd3ef3f65c2a38f62d",
-  "size": 42611368,
-  "notes": "Volume égal plus rapide et en douceur ; albums sans site dans le nom ; boutons visibles sur téléphone ; « Garder le son » plus fiable."
+  "version": "1.50.0",
+  "build": 268,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.50.0-268/Flow-1.50.0-268.apk",
+  "sha256": "5d9502e3cd514e3b24aedef2155ef847ed6ad0a8713673d705120eaeb4415324",
+  "size": 42676948,
+  "notes": "Karaoké réparé : la voix est vraiment retirée. Podcasts : les silences sont vraiment sautés. L'égaliseur remarche avec eux."
 }
