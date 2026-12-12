@@ -1,8 +1,8 @@
 {
-  "version": "1.46.0",
-  "build": 260,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.46.0-260/Flow-1.46.0-260.apk",
-  "sha256": "c57a2c9865ba1dcdd67cd61452e30849f3e0875479aaa309fce2a5f73e6cee2e",
-  "size": 42610372,
-  "notes": "Envoyer à un ami, sans internet : un morceau, un album, une liste ou une vidéo › Envoyer à un ami ; ton ami scanne le QR code dans Toi › Recevoir d'un ami."
+  "version": "1.47.0",
+  "build": 262,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.47.0-262/Flow-1.47.0-262.apk",
+  "sha256": "2d67751ad8b8e4b586010ce0ea27db95561208093da02de41fd08346af678da4",
+  "size": 42610804,
+  "notes": "Reçus sur WhatsApp : tes sons et clips rangés et datés, à nommer en un toucher. « Garder le son » d'une vidéo : la musique d'un clip dans ta musique, sans perte."
 }
