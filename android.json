@@ -1,8 +1,8 @@
 {
-  "version": "1.44.0",
-  "build": 256,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.44.0-256/Flow-1.44.0-256.apk",
-  "sha256": "ba496a8afb0facb46780fd766ccafcdb92af7a6cebc68eddcfadfb1def33a941",
-  "size": 41603901,
-  "notes": "Passe de finition écran par écran : mode clair soigné sur téléphone, statistiques, réglages et nettoyage mieux rangés sur petit écran, Lecture et Aléatoire en tête des morceaux."
+  "version": "1.45.0",
+  "build": 258,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.45.0-258/Flow-1.45.0-258.apk",
+  "sha256": "79884d66720128e5f7b7350c7281f445cf149b7f7b1bd30b3af357c1fd839111",
+  "size": 41604513,
+  "notes": "Volume égal : plus de morceau qui fait sursauter, même la musique de WhatsApp. Titres et artistes nettoyés (« Official Video », sites…). Nettoyage › Compléter en ligne : albums et pochettes retrouvés."
 }
