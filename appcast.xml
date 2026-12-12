@@ -4,6 +4,15 @@
     <title>Lecteur</title>
     <language>fr</language>
     <item>
+      <title>Flow 1.45.0</title>
+      <pubDate>Sat, 12 Dec 2026 11:07:27 +0000</pubDate>
+      <sparkle:version>258</sparkle:version>
+      <sparkle:shortVersionString>1.45.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Volume égal : plus de morceau qui fait sursauter, même la musique de WhatsApp. Titres et artistes nettoyés (« Official Video », sites…). Nettoyage › Compléter en ligne : albums et pochettes retrouvés.</p>]]></description>
+      <enclosure url="https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/v1.45.0/Flow-1.45.0.dmg" type="application/octet-stream" sparkle:edSignature="JxOZGpdGAxsefhujCuufyykynholNyThTdv/aodfBJNl9iMuv2VWcN0LyinvGxkGjTFo4jXuDQyUITx4da7MBA==" length="74635697" />
+    </item>
+    <item>
       <title>Flow 1.44.0</title>
       <pubDate>Sat, 12 Dec 2026 09:44:26 +0000</pubDate>
       <sparkle:version>256</sparkle:version>
