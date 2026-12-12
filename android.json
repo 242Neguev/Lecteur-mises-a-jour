@@ -1,8 +1,8 @@
 {
-  "version": "1.43.0",
-  "build": 253,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.43.0-253/Flow-1.43.0-253.apk",
-  "sha256": "0e02d31bf3a6a8b216e7aad68db94c87636d57e7765aeb402298fd28c01f8ed8",
-  "size": 41603729,
-  "notes": "Plus fluide sur téléphone ; ta musique en un toucher depuis l'accueil ; thèmes au choix : Météo (les couleurs du temps qu'il fait là où tu es), Océan, Forêt, Coucher de soleil, Nuit, Bonbon, Pochette, Saisons."
+  "version": "1.44.0",
+  "build": 256,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.44.0-256/Flow-1.44.0-256.apk",
+  "sha256": "ba496a8afb0facb46780fd766ccafcdb92af7a6cebc68eddcfadfb1def33a941",
+  "size": 41603901,
+  "notes": "Passe de finition écran par écran : mode clair soigné sur téléphone, statistiques, réglages et nettoyage mieux rangés sur petit écran, Lecture et Aléatoire en tête des morceaux."
 }
