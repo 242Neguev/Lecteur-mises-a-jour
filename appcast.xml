@@ -4,6 +4,15 @@
     <title>Lecteur</title>
     <language>fr</language>
     <item>
+      <title>Flow 1.49.0</title>
+      <pubDate>Sat, 12 Dec 2026 20:18:25 +0000</pubDate>
+      <sparkle:version>266</sparkle:version>
+      <sparkle:shortVersionString>1.49.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Volume égal plus rapide et en douceur ; albums sans site dans le nom ; boutons visibles sur téléphone ; « Garder le son » plus fiable.</p>]]></description>
+      <enclosure url="https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/v1.49.0/Flow-1.49.0.dmg" type="application/octet-stream" sparkle:edSignature="TMXWKfY06l0AZIvh0AyW9faaZA0/bCnflz5ok8upLyuI4QwTV/HtH3MP2ZNecMtimyTrkb02vq/vRyVfejQjDA==" length="74595506" />
+    </item>
+    <item>
       <title>Flow 1.48.0</title>
       <pubDate>Sat, 12 Dec 2026 19:43:51 +0000</pubDate>
       <sparkle:version>264</sparkle:version>
