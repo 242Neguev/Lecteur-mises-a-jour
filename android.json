@@ -1,8 +1,8 @@
 {
-  "version": "1.51.0",
-  "build": 270,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.51.0-270/Flow-1.51.0-270.apk",
-  "sha256": "310eb83cf198293eb0575ba0924035c9d30433c6b66003d72070771c7fbeda99",
+  "version": "1.52.0",
+  "build": 272,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.52.0-272/Flow-1.52.0-272.apk",
+  "sha256": "c8bf121c760636390c7891d7434135f6eeaebea69357f47e97f687266abf899c",
   "size": 42676944,
-  "notes": "Karaoké : la voix est retirée 3 fois plus vite sur téléphone."
+  "notes": "Correction urgente : après le karaoké, les morceaux suivants n'avaient plus de son."
 }
