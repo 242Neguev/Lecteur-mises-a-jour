@@ -1,8 +1,8 @@
 {
-  "version": "1.41.0",
-  "build": 247,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.41.0-247/Flow-1.41.0-247.apk",
-  "sha256": "c720516520e8d4d3443c842a9776096f5bf86dec09dda370748283f4dce2b922",
-  "size": 41471961,
-  "notes": "Le Lecteur devient Flow : nouveau nom, nouveau logo et nouvelle icône, sur toutes les versions. Tes données et tes réglages sont gardés."
+  "version": "1.42.0",
+  "build": 249,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.42.0-249/Flow-1.42.0-249.apk",
+  "sha256": "e2d2b6595b78c12075a51ca4720d955cb16966192666574bcdad58fc33f0266e",
+  "size": 41537497,
+  "notes": "Flow prend vie : démarrage animé (le câble se branche), câble qui ondule avec la musique, progression en câble, barres onde-lecture, bouton lecture qui se transforme, écrans vides illustrés."
 }
