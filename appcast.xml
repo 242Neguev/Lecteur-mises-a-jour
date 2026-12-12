@@ -4,6 +4,15 @@
     <title>Lecteur</title>
     <language>fr</language>
     <item>
+      <title>Flow 1.48.0</title>
+      <pubDate>Sat, 12 Dec 2026 19:43:51 +0000</pubDate>
+      <sparkle:version>264</sparkle:version>
+      <sparkle:shortVersionString>1.48.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Mode économie (batterie et données mobiles). Nettoyage › Ce qui prend le plus de place. Sauvegarde chaque semaine, et une restauration qui retrouve tes morceaux sur un nouveau téléphone.</p>]]></description>
+      <enclosure url="https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/v1.48.0/Flow-1.48.0.dmg" type="application/octet-stream" sparkle:edSignature="MHw9UwbFiekFUVgHqSvInIv0GlKLk65OBhJQkhWTctpyAP3wqd5hvUPJUBvGU6i1bxA71JQii5dzxopyH9H+Dg==" length="74592092" />
+    </item>
+    <item>
       <title>Flow 1.47.0</title>
       <pubDate>Sat, 12 Dec 2026 19:28:56 +0000</pubDate>
       <sparkle:version>262</sparkle:version>
