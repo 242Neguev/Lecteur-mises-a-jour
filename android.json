@@ -1,8 +1,8 @@
 {
-  "version": "1.42.0",
-  "build": 249,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.42.0-249/Flow-1.42.0-249.apk",
-  "sha256": "e2d2b6595b78c12075a51ca4720d955cb16966192666574bcdad58fc33f0266e",
-  "size": 41537497,
-  "notes": "Flow prend vie : démarrage animé (le câble se branche), câble qui ondule avec la musique, progression en câble, barres onde-lecture, bouton lecture qui se transforme, écrans vides illustrés."
+  "version": "1.43.0",
+  "build": 253,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.43.0-253/Flow-1.43.0-253.apk",
+  "sha256": "0e02d31bf3a6a8b216e7aad68db94c87636d57e7765aeb402298fd28c01f8ed8",
+  "size": 41603729,
+  "notes": "Plus fluide sur téléphone ; ta musique en un toucher depuis l'accueil ; thèmes au choix : Météo (les couleurs du temps qu'il fait là où tu es), Océan, Forêt, Coucher de soleil, Nuit, Bonbon, Pochette, Saisons."
 }
