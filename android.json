@@ -1,8 +1,8 @@
 {
-  "version": "1.52.0",
-  "build": 272,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.52.0-272/Flow-1.52.0-272.apk",
-  "sha256": "c8bf121c760636390c7891d7434135f6eeaebea69357f47e97f687266abf899c",
+  "version": "1.53.0",
+  "build": 275,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.53.0-275/Flow-1.53.0-275.apk",
+  "sha256": "8e40c88df2cc0688145fb9bb739a6a6a656cf1fbce5baaf976aadefab664f034",
   "size": 42676944,
-  "notes": "Correction urgente : après le karaoké, les morceaux suivants n'avaient plus de son."
+  "notes": "Son plus fort et stable (le volume ne fond plus). Karaoké : la lecture ne se bloque plus en le quittant ni en revenant sur un titre."
 }
