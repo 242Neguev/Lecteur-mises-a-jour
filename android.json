@@ -1,8 +1,8 @@
 {
-  "version": "1.53.0",
-  "build": 275,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.53.0-275/Flow-1.53.0-275.apk",
-  "sha256": "8e40c88df2cc0688145fb9bb739a6a6a656cf1fbce5baaf976aadefab664f034",
-  "size": 42676944,
-  "notes": "Son plus fort et stable (le volume ne fond plus). Karaoké : la lecture ne se bloque plus en le quittant ni en revenant sur un titre."
+  "version": "1.54.0",
+  "build": 277,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.54.0-277/Flow-1.54.0-277.apk",
+  "sha256": "a2460ae5cc10b99c32a194eb14163d9f98694f73b016bea072831a0a618122c3",
+  "size": 42676948,
+  "notes": "Karaoké : instru plus forte, basses renforcées, cymbales gardées."
 }
