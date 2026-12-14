@@ -1,8 +1,8 @@
 {
-  "version": "1.55.0",
-  "build": 282,
-  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.55.0-282/Flow-1.55.0-282.apk",
-  "sha256": "d2c2ff670098ff71d86b9198d2d9f73c31bef6cf5b356adadcf21fe8826d398d",
-  "size": 70219452,
-  "notes": "Karaoké par IA : la voix vraiment retirée (modèle à télécharger une fois, 67 Mo), deux modes : Voix guide ou Trous comblés. Sur téléphone : préparation pendant la charge (Réglages › Karaoké)."
+  "version": "1.56.0",
+  "build": 284,
+  "url": "https://github.com/242Neguev/Lecteur-mises-a-jour/releases/download/android-v1.56.0-284/Flow-1.56.0-284.apk",
+  "sha256": "4cd274447ddb875388b2b7dfe2108dad6fd5524d93420592ca3d9710c562fc3b",
+  "size": 70350496,
+  "notes": "Karaoké par IA sur téléphone : nouveau modèle bien plus léger et rapide (35 Mo, quelques dizaines de secondes par morceau) ; le Mac garde le modèle le plus précis."
 }
